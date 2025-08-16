@@ -1,0 +1,10 @@
+[
+    {
+        "text": "pretz",
+        "audio_path": "output/samples/test_audio_0001_pretz.wav",
+        "source_file": "test_audio.wav",
+        "start_time": 2.76,
+        "end_time": 2.78,
+        "tempo": 143.5546875
+    }
+]
